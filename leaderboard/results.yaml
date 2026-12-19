@@ -13,7 +13,7 @@
 results_repo: llamaindex/ParseBench-results
 data_repo: llamaindex/ParseBench
 data_revision: c09a5adbece6786e5c09eb7d9c012b22e83cadaa
-scored_with: 0725051c78b078a533d6c9c1382e70900185ec7e
+scored_with: c343c2e2cddd4226c9093053a9070a44cdc213ca
 rows:
 - provider: LlamaParse Cost Effective
   status: verified
